@@ -13,7 +13,7 @@ gem "minima", "~> 2.5"
 
 # If you want to use GitHub Pages, remove the "gem "jekyll"" above and
 # uncomment the line below. To upgrade, run `bundle update github-pages`.
-gem "github-pages", "~> 228", group: :jekyll_plugins
+gem "github-pages", "~> 233", group: :jekyll_plugins
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
@@ -38,3 +38,7 @@ gem "webrick", "~> 1.8"
 
 gem "jekyll-sitemap"
 gem 'jekyll-redirect-from'
+gem "rubyzip", ">= 3.4.0"
+gem "activesupport", ">= 8.0.5.2"
+gem "addressable", ">= 2.9.1"
+gem "nokogiri", ">= 1.19.5"
