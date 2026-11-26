@@ -3,4 +3,5 @@
 ## Dev setup
 
 - Install jekyll
+- Run `bundle install`
 - Run `bundle exec jekyll serve`
