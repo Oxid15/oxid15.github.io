@@ -6,7 +6,7 @@ lang: en
 # Hi, I'm Ilia - Machine Learning Engineer with Specialty in Computer Vision
 
 I'm passioned about computer vision in either classical image processing or ML sense and
-love to tackle real-life challenging engineering problems with unusual conditions and solutions.
+love to tackle real-life engineering problems with unusual conditions and solutions.
 In the mean time I play classical guitar, learn languages, build [open source projects](https://ilia-moiseev.com/projects.html) and write [blog posts](https://ilia-moiseev.com/posts.html).
 
 ## **Experience**
@@ -15,34 +15,37 @@ In the mean time I play classical guitar, learn languages, build [open source pr
 
 Japan / Tokyo, Nov 2026 - now
 
-Working on vision models for digital twins as a part of [Woven City](https://www.woven-city.global/) project.
+Working on computer vision models for digital twins as a part of [Woven City](https://www.woven-city.global/) project.
 
 ### **Machine Learning Researcher - [Huawei](https://www.huawei.com/)**
 
 Russia / Saint-Petersburg, July 2024 - Oct 2026, 2 years
 
-I was mostly working on making very efficient ML models for raw video signal processing used in next-generation of Huawei mobile devices.
+Was working on making very efficient ML models for raw video signal processing used in next-generation of Huawei mobile devices.
+Architecture optimization for specific hardware, training strategies, synthetic data generation. Leading an internship of a
+PhD student competing in a low-light image signal processing (ISP) contest.
 
 ### **Machine Learning Engineer - [Sarafan Tech](https://sarafan.tech/)**
 
 Russia / Saint-Petersburg, October 2021 - July 2024, 3 years
 
 I was responsible for the whole lifecycle of ML project from data gathering and model training to deployment and monitoring.
-The communication with customers was an integral part of my work too. The projects were diverse, ranging from classical ML to NLP and computer vision.
-The most notable one was visual search system with the database with millions of entities.
+The investor communication was an integral part of my work. Diverse projects ranging from classical ML to NLP and computer vision.
+Built a visual search system for various types of collectibles (paintings, sports cards, toys) with tens of millions of items.
 
-### **Computer Vision Developer - [3DiVi Inc](https://3divi.com/)**
+### **Machine Learning Engineer / Computer Vision - [3DiVi Inc](https://3divi.com/)**
 
 Russia / Chelyabinsk, October 2020 - August 2021, 1 year
 
-Mostly worked on driver monitoring systems (DMS) using C++ and Python and deploying on Jetson Nano.
+Developing a driver monitoring system (DMS) using C++ and Python deployed on Jetson Nano.
 Implemented and maintained internal product usage cycle for customer-side issues identification.
 
-### **C++ Programmer - [Sonda Technologies](https://sonda-tech.com/)**
+### **Machine Learning Engineer / C++ - [Sonda Technologies](https://sonda-tech.com/)**
 
 Russia / Miass, August 2020 - August 2021, 1 year
 
 Replaced traditional rule-based classifier with own C++ implementation of a neural network for a fingerprint verification system.
+Tensorflow-trained model weights were loaded into a custom MLP implementation.
 
 ## **Education**
 
@@ -73,7 +76,7 @@ Here are some additional educational courses I took
 
 ### Programming Languages
 
-- Python - fluent, most of my projects are written using it, you can [check them out]({%link projects.md%}) 
+- Python - fluent, most of my projects are written using it, you can [check them out](https://ilia-moiseev.com/projects.html) 
 - SQL - know enough for most use cases
 - C++ - strong basis from my first education
 

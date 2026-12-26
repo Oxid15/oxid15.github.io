@@ -4,4 +4,5 @@
 
 - Install jekyll
 - Run `bundle install`
+- Run `bundle exec jekyll build`
 - Run `bundle exec jekyll serve`
